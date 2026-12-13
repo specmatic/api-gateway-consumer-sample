@@ -1,0 +1,11 @@
+build/
+.specmatic/
+*.jar
+node_modules/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+*.run.xml
